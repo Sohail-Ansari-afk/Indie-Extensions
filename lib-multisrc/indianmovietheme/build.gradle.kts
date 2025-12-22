@@ -1,6 +1,4 @@
-plugins {
-    id("lib-multisrc")
-}
+plugins { id("lib-multisrc") }
 
 baseVersionCode = 1
 
@@ -9,5 +7,5 @@ android {
 }
 
 dependencies {
-    implementation("androidx.preference:preference:1.2.1")
+    compileOnly("androidx.preference:preference:1.2.1")
 }
