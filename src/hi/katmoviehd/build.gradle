@@ -1,0 +1,9 @@
+ext {
+    extName = 'KatMovieHD'
+    extClass = '.KatMovieHD'
+    themePkg = 'indianmovietheme'
+    baseUrl = 'https://katmoviehd.pk'
+    overrideVersionCode = 0
+}
+
+apply from: "$rootDir/common.gradle"

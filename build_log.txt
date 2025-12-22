@@ -1,0 +1,26 @@
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+A problem occurred configuring project ':buildSrc'.
+> Multiple build operations failed.
+      Could not read workspace metadata from C:\Users\ka950\.gradle\caches\8.13\transforms\ddbcc95240b52c6e3d609ac7c2ebd2ee\metadata.bin
+      Could not read workspace metadata from C:\Users\ka950\.gradle\caches\8.13\transforms\b92259916cfa8d3453e72345084b0abf\metadata.bin
+      Could not read workspace metadata from C:\Users\ka950\.gradle\caches\8.13\transforms\4515da6671b69fb128505938dbdb32ed\metadata.bin
+      Could not read workspace metadata from C:\Users\ka950\.gradle\caches\8.13\transforms\161bbef99ba6c13f50d79c662481d28f\metadata.bin
+      Could not read workspace metadata from C:\Users\ka950\.gradle\caches\8.13\transforms\51cd6c986146dea5b5da7cb68a8a99a0\metadata.bin
+      Could not read workspace metadata from C:\Users\ka950\.gradle\caches\8.13\transforms\6a74fff8916b598a2b85daf6c8333605\metadata.bin
+   > Could not read workspace metadata from C:\Users\ka950\.gradle\caches\8.13\transforms\ddbcc95240b52c6e3d609ac7c2ebd2ee\metadata.bin
+   > Could not read workspace metadata from C:\Users\ka950\.gradle\caches\8.13\transforms\b92259916cfa8d3453e72345084b0abf\metadata.bin
+   > Could not read workspace metadata from C:\Users\ka950\.gradle\caches\8.13\transforms\4515da6671b69fb128505938dbdb32ed\metadata.bin
+   > Could not read workspace metadata from C:\Users\ka950\.gradle\caches\8.13\transforms\161bbef99ba6c13f50d79c662481d28f\metadata.bin
+   > Could not read workspace metadata from C:\Users\ka950\.gradle\caches\8.13\transforms\51cd6c986146dea5b5da7cb68a8a99a0\metadata.bin
+   > Could not read workspace metadata from C:\Users\ka950\.gradle\caches\8.13\transforms\6a74fff8916b598a2b85daf6c8333605\metadata.bin
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 1s
