@@ -11,12 +11,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Master Branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           path: master
 
       - name: Checkout Repo Branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: repo
           path: repo
